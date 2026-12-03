@@ -1,0 +1,31 @@
+{
+  "stage": "R3 geometric corridor hypothesis and membership audit",
+  "longitudinal_bin_m": 2,
+  "transverse_bin_m": 0.25,
+  "transverse_search_limits_m": [
+    -24,
+    24
+  ],
+  "minimum_lower_points_per_cell": 8,
+  "profile_median_window_bins": 3,
+  "adjacent_smoothed_jump_max_m": 0.04,
+  "transverse_slope_window_bins": 5,
+  "abs_transverse_slope_max": 0.12,
+  "seed_max_distance_from_PCA_zero_m": 4,
+  "minimum_band_width_m": 6,
+  "default_inward_margin_m": 0.5,
+  "margin_sensitivity_m": [
+    0,
+    0.25,
+    0.5,
+    1
+  ],
+  "core_half_width_m": 2,
+  "guard_width_m": 1,
+  "patch_half_length_m": 1,
+  "cell_span_max_m": 0.12,
+  "cell_IQR_max_m": 0.08,
+  "point_height_padding_m": 0.02,
+  "centerline_polynomial_degree": 2,
+  "no_target_or_ML_inputs": true
+}

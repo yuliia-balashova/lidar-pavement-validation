@@ -1,0 +1,46 @@
+{
+  "model_features": [
+    "RMSz",
+    "IQRz",
+    "MADz",
+    "Ss",
+    "Sn",
+    "kappa1",
+    "kappa2",
+    "As",
+    "density",
+    "planarity"
+  ],
+  "targets": [
+    "Dmean",
+    "RD",
+    "RA",
+    "RW"
+  ],
+  "target_units": {
+    "Dmean": "m",
+    "RD": "m",
+    "RA": "m^2 transverse cross-sectional area",
+    "RW": "m"
+  },
+  "excluded_from_predictors": [
+    "patch_id",
+    "section",
+    "s_start",
+    "s_end",
+    "s_center",
+    "n_center",
+    "X_center",
+    "Y_center",
+    "RD_A",
+    "RA_A",
+    "RD_B",
+    "RA_B",
+    "point_count",
+    "Dmean",
+    "RD",
+    "RA",
+    "RW"
+  ],
+  "note": "Geometry-only pseudo-label task; fit scalers and models inside training folds only."
+}

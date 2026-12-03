@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it and the associated article."
+title: "lidar-pavement-validation: evaluation designs and descriptor estimators for mobile LiDAR pavement geometry"
+version: 1.1.2-rc1
+license: MIT
+keywords: [mobile LiDAR, pavement geometry, spatial cross-validation, information leakage, point-cloud regression]
+authors:
+  - family-names: Balashov
+    given-names: Andrii
+    orcid: "https://orcid.org/0009-0007-5833-0888"
+    affiliation: "Ukrainian State University of Science and Technologies"
+  - family-names: Demianenko
+    given-names: Viktor
+    orcid: "https://orcid.org/0000-0003-0427-4263"
+    affiliation: "Ukrainian State University of Science and Technologies"
+  - family-names: Balashova
+    given-names: Yuliia
+    orcid: "https://orcid.org/0000-0002-2286-9263"
+    affiliation: "Ukrainian State University of Science and Technologies"
+  - family-names: Lando
+    given-names: Evgeni
+    orcid: "https://orcid.org/0000-0002-2608-931X"
+    affiliation: "Ukrainian State University of Science and Technologies"
+  - family-names: Ishutina
+    given-names: Hanna
+    orcid: "https://orcid.org/0000-0002-0665-3040"
+    affiliation: "Ukrainian State University of Science and Technologies"

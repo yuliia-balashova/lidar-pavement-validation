@@ -1,0 +1,106 @@
+{
+  "stage": "Model stage of the LiDAR pavement descriptor transfer study",
+  "patch_length_m": 2,
+  "patch_width_m": 4,
+  "random_seeds": [
+    11,
+    23,
+    37,
+    42,
+    101
+  ],
+  "test_fraction": 0.2,
+  "blocked_folds": 5,
+  "edge_buffers_m": [
+    0,
+    2,
+    5,
+    10
+  ],
+  "inner_validation": "one whole section from outer training, cyclic by outer split ordinal, same for all models/seeds/budgets; minimum 10 validation windows",
+  "primary_seed": 42,
+  "neural_stability_seeds": [
+    11,
+    23,
+    42
+  ],
+  "point_budgets": [
+    128,
+    512
+  ],
+  "primary_point_budget": 128,
+  "primary_all_schemes": true,
+  "extra_seed_and_budget_schemes": [
+    "LOSO"
+  ],
+  "ridge_alphas": [
+    0.1,
+    1,
+    10,
+    100
+  ],
+  "neural": {
+    "implementation": "explicit NumPy forward/backward with finite-difference tests; no PyTorch dependency",
+    "groups": 16,
+    "neighbors": 32,
+    "radius_m": 0.6,
+    "local_MLP": [
+      6,
+      16,
+      24
+    ],
+    "global_MLP": [
+      27,
+      32,
+      48
+    ],
+    "head_hidden": 32,
+    "outputs": 4,
+    "max_epochs": 80,
+    "minimum_epochs_before_stopping": 10,
+    "patience": 10,
+    "minimum_validation_improvement": 1e-05,
+    "batch_size": 128,
+    "learning_rate": 0.001,
+    "L2_weights": 0.0001,
+    "gradient_clip_norm": 5,
+    "Adam_beta1": 0.9,
+    "Adam_beta2": 0.999,
+    "Adam_epsilon": 1e-08
+  },
+  "xgboost": {
+    "genuine_library_required": true,
+    "candidates": [
+      {
+        "max_depth": 2,
+        "learning_rate": 0.05,
+        "reg_lambda": 1
+      },
+      {
+        "max_depth": 4,
+        "learning_rate": 0.03,
+        "reg_lambda": 1
+      },
+      {
+        "max_depth": 3,
+        "learning_rate": 0.05,
+        "reg_lambda": 5
+      }
+    ],
+    "max_rounds": 800,
+    "early_stopping_rounds": 30,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "min_child_weight": 3,
+    "nthread": 2,
+    "objective": "reg:squarederror",
+    "tree_method": "hist"
+  },
+  "uncertainty": {
+    "section_cluster_bootstrap_replicates": 2000,
+    "seed": 2026
+  },
+  "threads": 2,
+  "minimum_inner_validation_windows": 10,
+  "minimum_inner_fit_windows": 100
+}

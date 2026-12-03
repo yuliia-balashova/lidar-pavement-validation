@@ -1,0 +1,30 @@
+{
+  "stage": "R4 curvilinear geometry control",
+  "axis": "quadratic robust fit of R3 observed corridor midpoints; analytic normal projection",
+  "pca_transverse_pool_halfwidth_m": 24,
+  "normal_pool_halfwidth_m": 24,
+  "main_stride_m": 0.5,
+  "main_lateral_centers_m": [
+    -8,
+    -4,
+    0,
+    4,
+    8
+  ],
+  "cell_m": 0.25,
+  "lower_surface_tolerance_m": 0.06,
+  "curved_main_cell_origin_s_m": 0,
+  "curved_main_cell_origin_n_m": -12,
+  "curved_secondary_phase_shift_m": 0.125,
+  "dense_longitudinal_stride_m": 2,
+  "dense_lateral_spacing_m": 0.5,
+  "dense_lateral_range_m": [
+    -8,
+    8
+  ],
+  "ROI_inward_margin_m": 0.5,
+  "geometry_thresholds_source": "preprocessing/geometry_config.json; original and all-bin strict rules reported separately",
+  "fit_basis_source": "current section corridor_boundaries.csv; observed known rows only",
+  "no_ML_training": true,
+  "no_sample_count_target": true
+}

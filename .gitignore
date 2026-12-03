@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+demo_run/
+my_dataset/
+my_results/
+my_metrics/
+*.las
+*.laz

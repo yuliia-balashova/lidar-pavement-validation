@@ -1,0 +1,83 @@
+{
+  "version": "IJPE geometry R2 isolated-low-return audit",
+  "status": "new reconstruction; not recovery of the original 762-patch matrix",
+  "coordinate_frame": "PCA of deterministic <=250000 point sample as surviving extraction script; positive longitudinal X component; central transverse median",
+  "longitudinal_crop_quantiles": [
+    0.02,
+    0.98
+  ],
+  "candidate_half_width_m": 12.0,
+  "lower_surface_cell_m": 0.25,
+  "lower_surface_tolerance_m": 0.06,
+  "patch_length_m": 2.0,
+  "patch_width_m": 4.0,
+  "stride_m": 0.5,
+  "lateral_centres_m": [
+    -8,
+    -4,
+    0,
+    4,
+    8
+  ],
+  "minimum_points": 128,
+  "profile_bin_m": 0.1,
+  "profile_elevation_quantile": 0.2,
+  "profile_valid_fraction": 0.95,
+  "guard_width_m": 1.0,
+  "guard_bin_m": 0.2,
+  "guard_valid_fraction": 0.8,
+  "guard_max_jump_m": 0.04,
+  "guard_max_abs_slope": 0.12,
+  "core_bin_m": 0.2,
+  "core_valid_fraction": 0.95,
+  "core_span_max_m": 0.12,
+  "core_span_pass_fraction": 0.95,
+  "core_iqr_max_m": 0.08,
+  "core_iqr_pass_fraction": 0.9,
+  "savgol_window_bins": 5,
+  "savgol_polyorder": 2,
+  "reference_window_bins": 11,
+  "reference_B_percentile": 85,
+  "component_threshold_floor_m": 0.003,
+  "component_threshold_peak_fraction": 0.2,
+  "component_width_range_m": [
+    0.25,
+    2.5
+  ],
+  "point_budgets": [
+    128,
+    512
+  ],
+  "random_seeds": [
+    11,
+    23,
+    37,
+    42,
+    101
+  ],
+  "blocked_folds": 5,
+  "edge_to_edge_buffers_m": [
+    0,
+    2,
+    5,
+    10
+  ],
+  "note": "Underspecified choices are explicitly reconstructed in METHODS.md before modelling; no tuning to original sample count or reported performance.",
+  "prefilter": {
+    "enabled": true,
+    "k_neighbors": 32,
+    "maximum_radius_m": 0.5,
+    "minimum_neighbors": 16,
+    "lower_gap_floor_m": 0.03,
+    "robust_sigma_multiplier": 4.0,
+    "compatible_height_m": 0.02,
+    "minimum_compatible_neighbors": 3,
+    "chunk_size": 32768,
+    "sensitivity_floors_m": [
+      0.02,
+      0.03,
+      0.05
+    ],
+    "height_support_domain": "All other raw measurements in the XY radius, not limited to k nearest"
+  }
+}

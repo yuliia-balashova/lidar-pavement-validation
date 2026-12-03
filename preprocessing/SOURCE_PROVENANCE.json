@@ -1,0 +1,27 @@
+{
+  "prefilter.py": {
+    "source_version": "ijpe_geometry_r2",
+    "original_sha256": "2026b5b3d3f603b5c8c9cf27a8cf9eec4fd9e7b56a24f80c27b7c1f4bb8bee0a"
+  },
+  "corridor.py": {
+    "source_version": "ijpe_geometry_r3",
+    "original_sha256": "005223845fc7e5a58dbcb94ebf3812d81506679a255110de7d9723b6225ed11e"
+  },
+  "checks.py": {
+    "source_version": "ijpe_geometry_r5",
+    "original_sha256": "042038d85d40adf6eafa81063de8dc79ffb3ddba6026930bdfa74500fe94a90c"
+  },
+  "quality.py": {
+    "source_version": "ijpe_geometry_r5",
+    "original_sha256": "4b1f7f7b9f44e1668d90cc06fb50f3167b61e36d36f645455d2753f53ad5f7f1"
+  },
+  "alignment.py": {
+    "source_version": "ijpe_geometry_r4",
+    "original_sha256": "b9a67b43a9379aca3a5d9e9dfcf65cfc57f907526ab91a84c953c343c7a83a9b"
+  },
+  "geometry.py": {
+    "source_version": "R2",
+    "original_sha256": "ddd0a8737ddf78c9023b1fc02cbfb077eacc232485dd59f7e62d044ba3b33326",
+    "scope": "unchanged reusable definitions before the historic run function"
+  }
+}
