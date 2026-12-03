@@ -1,14 +1,18 @@
 # lidar-pavement-validation
 
-Version 1.1.2-rc1 is an audited release candidate accompanying the revised IJPE manuscript *Machine-Learning Assessment of Pavement Geometric Deformation from Mobile LiDAR under Spatially Independent Validation* by A. Balashov, V. Demianenko, Y. Balashova, E. Lando and H. Ishutina. The article is under review. This source package is prepared for release; an archive DOI is assigned only when the release is deposited.
+Version 1.1.2 accompanies the revised IJPE manuscript *Machine-Learning Assessment of Pavement Geometric Deformation from Mobile LiDAR under Spatially Independent Validation* by A. Balashov, V. Demianenko, Y. Balashova, E. Lando and H. Ishutina. The article is under review.
 
-**Release-candidate status.** This candidate adds configuration safety checks and correct XGBoost seed identities. Default settings were retained. The 2026-11-30 audit reran the controls, artificial raw processing and available baseline/neural training; XGBoost execution still requires the author check in `RELEASE_CANDIDATE_CHECKS.md` because this audit environment could not install that dependency. The historical real-data verification below refers to version 1.1.1, not a fresh candidate field-data run.
+**Local verification completed.** On 2026-12-02, Yuliia Balashova ran the candidate on Windows 10 (64-bit), Python 3.12.10, with all five pinned dependencies, including XGBoost 3.4.1. All 13 regression tests, prefilter and geometry controls, neural functional checks and both artificial demos passed. Saved-model replay checked 2556 prediction rows with maximum absolute difference 0.0. Version 1.1.2 changes release metadata and documentation only relative to the tested 1.1.2-rc1 sources; Python code, configurations and dependencies are unchanged. See `RELEASE_CANDIDATE_CHECKS.md` for evidence and the earlier limited Linux audit. Final GitHub Actions and publication are separate release steps; this document does not certify their completion.
+
+Repository: https://github.com/yuliia-balashova/lidar-pavement-validation
+
+Software DOI: https://doi.org/10.5281/zenodo.24796320 (reserved for this version; registration occurs when the Zenodo record is published).
 
 The software evaluates transfer of four **geometric pseudo-labels** (Dmean, RD, RA and RW) and the effect of random, buffered-block and section-held-out validation. It does not supply field-confirmed defect labels or a validated maintenance decision system. All thresholds and model choices are explicit. The study data and trained study weights are excluded.
 
 ## Install
 
-The tested environment is Linux x86-64, Python 3.12, with the versions in `requirements.txt`:
+The local all-model verification used Windows 10 (64-bit), Python 3.12.10, with the versions in `requirements.txt`. The earlier Linux audit is documented separately:
 
 ```bash
 python -m pip install -r requirements.txt
@@ -155,7 +159,7 @@ The regression tests cover zero-padded/numeric IDs, repeated source IDs, conflic
 
 The M-30 survey was supplied for research use and is not distributed because of restrictions on georeferencing strategic transport infrastructure during martial law in Ukraine. A derived benchmark and fitted weights are available for confidential editorial review through the authors. Their availability does not imply public access or permission to redistribute them.
 
-Before depositing the release, fill `repository-code` and the software DOI in `CITATION.cff` with the actual published records, and insert those same identifiers into the manuscript, supplement, response and cover letter. Do not upload an author archive or generated survey outputs. The source package contains code, configurations and artificial controls only.
+The repository URL and reserved version DOI are recorded in `CITATION.cff`. After publication, verify the release and DOI links and insert the actual published identifiers into the manuscript, supplement, response and cover letter. Do not upload an author archive or generated survey outputs. The source package contains code, configurations and artificial controls only.
 
 ## License
 

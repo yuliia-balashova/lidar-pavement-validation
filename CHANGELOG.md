@@ -1,3 +1,11 @@
+# 1.1.2 — release preparation 2026-12-03
+
+- Record the successful local author-side verification performed by Yuliia Balashova on 2026-12-02: Windows 10 (64-bit), Python 3.12.10, all five pinned dependencies including XGBoost 3.4.1.
+- All 13 regression tests, prefilter/geometry controls, neural functional checks and both artificial demos passed. All-model replay checked 2556 prediction rows with zero maximum absolute difference; raw LAS demo retained 545 windows from five sections.
+- Update final version metadata, transferred repository URL and reserved Zenodo version DOI; regenerate source checksums.
+- Python implementations, numerical configurations and dependencies are byte-identical to the tested 1.1.2-rc1 package. No new field-data results are claimed.
+- Final-commit GitHub Actions and publication remain separate steps. The preparation date above is not a claim that the release or Zenodo record has been published.
+
 # 1.1.2-rc1 — 2026-11-30
 
 - Reject unsupported edits to fixed geometry/architecture settings instead of silently ignoring them. Preserve the default numerical protocol.

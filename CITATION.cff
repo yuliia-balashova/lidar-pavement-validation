@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it and the associated article."
 title: "lidar-pavement-validation: evaluation designs and descriptor estimators for mobile LiDAR pavement geometry"
-version: 1.1.2-rc1
+version: 1.1.2
 license: MIT
 keywords: [mobile LiDAR, pavement geometry, spatial cross-validation, information leakage, point-cloud regression]
 authors:
@@ -25,3 +25,7 @@ authors:
     given-names: Hanna
     orcid: "https://orcid.org/0000-0002-0665-3040"
     affiliation: "Ukrainian State University of Science and Technologies"
+type: software
+repository-code: "https://github.com/yuliia-balashova/lidar-pavement-validation"
+url: "https://github.com/yuliia-balashova/lidar-pavement-validation"
+doi: "10.5281/zenodo.24796320"
